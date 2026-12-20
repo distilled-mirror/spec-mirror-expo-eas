@@ -1,0 +1,9 @@
+{
+  "source": "https://docs.expo.dev",
+  "pages": [
+    {
+      "url": "https://docs.expo.dev/push-notifications/sending-notifications/",
+      "file": "sending-notifications.md"
+    }
+  ]
+}
